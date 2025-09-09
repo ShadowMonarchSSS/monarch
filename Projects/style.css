@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 800PX;
+    background-color: beige;
+
+}
+
+.all {
+     font-family: "Hanken Grotesk", sans-serif;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     min-height:100%;
+     flex-direction:row;
+     border-radius:10px;
+}
+
+.first {
+    background-color:hsl(234, 85%, 45%) ;
+    border-radius:10px;
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    flex-direction: column;
+    
+    
+}
+
+.total {
+    margin-top:-40px;
+} 
+ .text {
+    font-size: large;
+    width:280px;
+    padding:20px;
+    color:white;
+ }
+
+ .score {
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:180px;
+    height: 180px;
+    background-color: rgb(29, 40, 251);
+ }
+
+ .second {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    flex-direction: column;
+    background-color: white;
+    padding-bottom: 60px ;
+    padding-left:18px;
+    padding-right:18px;
+    border-radius:10px;
+ }
+
+ .stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius:10px;
+    background-color: antiquewhite;
+    width:200px;
+    border:10px;margin-top:-;
+
+ }
+
+ button {
+   width: 220px;
+   height:50px;
+ }
+
+ .stats {
+   width:300px;
+   padding:10px;
+   background-color: beige;
+   width:240px;
+   border-radius:10px;
+   padding-top:-40px;
+   
+ }
+
+ button {
+   color: white;
+   padding:8px;
+   border-radius:30px;
+   background-color: hsl(233, 63%, 11%);
+   width:300px;
+   margin-top:10px;
+   margin-bottom: -20px;
+   font-size: large;
+ }
+ h2 {
+   padding-right:70PX;
+ }
